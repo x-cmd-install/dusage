@@ -46,12 +46,12 @@ x install dusage
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 0 | 0 | 0 | 4 |
-| last60d | 2026-09-29 | 0 | 0 | 0 | 0 | 0 | 4 |
-| 90d | 2026-08-30 | 0 | 0 | 0 | 0 | 0 | 5 |
-| last180d | 2026-06-01 | 1 | 2 | 1 | 0 | 0 | 12 |
-| 360d | 2025-12-03 | 1 | 2 | 1 | 0 | 0 | 25 |
-| last720d | 2024-12-08 | 2 | 3 | 2 | 1 | 0 | 69 |
+| 30d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 4 |
+| last60d | 2026-09-30 | 0 | 0 | 0 | 0 | 0 | 4 |
+| 90d | 2026-08-31 | 0 | 0 | 0 | 0 | 0 | 5 |
+| last180d | 2026-06-02 | 1 | 2 | 1 | 0 | 0 | 12 |
+| 360d | 2025-12-04 | 1 | 2 | 1 | 0 | 0 | 25 |
+| last720d | 2024-12-09 | 2 | 3 | 2 | 1 | 0 | 69 |
 
 ## Release 资产
 
@@ -64,6 +64,10 @@ x install dusage
 | [dusage_0.4.1_amd64.deb](https://github.com/mihaigalos/dusage/releases/download/0.4.1/dusage_0.4.1_amd64.deb) | 349.9 KiB | `runtime/deb/amd64` |
 | [dusage_0.4.1_arm64.deb](https://github.com/mihaigalos/dusage/releases/download/0.4.1/dusage_0.4.1_arm64.deb) | 322.3 KiB | `runtime/deb/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/dusage) 上共有 **5** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**2** 个 ⚠️ 使用旧版本。
+
 ## 改进这些数据
 
 dusage 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `dusage` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -73,4 +77,4 @@ dusage 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261128.yml` · 2026-11-28T08:53:58Z._
+_数据快照: `data/card/261129.yml` · 2026-11-29T08:53:11Z._
