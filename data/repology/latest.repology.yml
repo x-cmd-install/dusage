@@ -4,9 +4,9 @@
     - dusage
     - dusage-debuginfo
   visiblename: dusage
-  version: 0.4.0
-  origversion: 0.4.0-alt1
-  status: outdated
+  version: 0.4.1
+  origversion: 0.4.1-alt1
+  status: newest
   summary: A command line disk usage information tool
   maintainers:
     - zerospirit@altlinux.org
