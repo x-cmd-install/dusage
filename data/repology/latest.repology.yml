@@ -62,3 +62,15 @@
     - pkgsrc-users@netbsd.org
   categories:
     - sysutils
+- repo: vaur
+  srcname: dusage-bin
+  binname: dusage-bin
+  visiblename: dusage-bin
+  version: 0.4.1
+  origversion: 0.4.1-1
+  status: newest
+  summary: A command line disk usage information tool
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
