@@ -5,7 +5,7 @@
     - dusage-debuginfo
   visiblename: dusage
   version: 0.4.1
-  origversion: 0.4.1-alt1
+  origversion: 0.4.1-alt2
   status: newest
   summary: A command line disk usage information tool
   maintainers:
